@@ -19,7 +19,7 @@ public interface OfficeEquipmentService extends IService<OfficeEquipment> {
     boolean updateEquipment(OfficeEquipmentBody body);
 
     /** 报废设备（保留记录，仅置为已报废状态） */
-    boolean scrapEquipment(String itemId);
+    boolean scrapEquipment(String itemId, String scrapOpreator);
 
     /** 按使用时间范围查询设备台账 */
     List<OfficeEquipment> queryEquipment(String startDate, String endDate);

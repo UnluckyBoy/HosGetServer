@@ -33,6 +33,12 @@ public class OfficeEquipment implements Serializable {
     private String status;
     /** 备注 */
     private String remark;
+    /** 创建人（对应列 create_opreator） */
+    private String createOpreator;
+    /** 修改人（对应列 update_opreator） */
+    private String updateOpreator;
+    /** 报废人（对应列 scrap_opreator） */
+    private String scrapOpreator;
     /** 实际报废时间 yyyy-MM-dd HH:mm:ss */
     private String scrapTime;
     /** 创建时间 */

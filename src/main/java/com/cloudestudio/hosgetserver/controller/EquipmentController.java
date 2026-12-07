@@ -34,7 +34,8 @@ public class EquipmentController {
     /**
      * 创建设备
      * POST /EquipmentApi/create
-     * body: {deviceName,deviceType,department,useDate,scrapDate,remark,itemId?(可留空)}
+     * body: {deviceName,deviceType,department,useDate,scrapDate,remark,createOpreator?,itemId?(可留空)}
+     * createOpreator 为创建人，对应表列 create_opreator
      */
     @RequestMapping("/create")
     public void create(HttpServletResponse response, @RequestBody OfficeEquipmentBody body) throws IOException {
@@ -52,7 +53,8 @@ public class EquipmentController {
     /**
      * 修改设备（已报废不可修改）
      * POST /EquipmentApi/update
-     * body: {itemId,deviceName,deviceType,department,useDate,scrapDate,remark}
+     * body: {itemId,deviceName,deviceType,department,useDate,scrapDate,remark,updateOpreator?}
+     * updateOpreator 为修改人，对应表列 update_opreator
      */
     @RequestMapping("/update")
     public void update(HttpServletResponse response, @RequestBody OfficeEquipmentBody body) throws IOException {
@@ -74,13 +76,16 @@ public class EquipmentController {
 
     /**
      * 报废设备（保留记录，仅置状态）
-     * POST /EquipmentApi/scrap?itemId=ITEM-001
+     * POST /EquipmentApi/scrap?itemId=ITEM-001&scrapOpreator=张有坤
+     * scrapOpreator 为报废人，对应表列 scrap_opreator，可不传
      */
     @RequestMapping("/scrap")
-    public void scrap(HttpServletResponse response, @RequestParam("itemId") String itemId) throws IOException {
+    public void scrap(HttpServletResponse response,
+                      @RequestParam("itemId") String itemId,
+                      @RequestParam(value = "scrapOpreator", required = false) String scrapOpreator) throws IOException {
         response.setContentType("application/json;charset=UTF-8");
         try {
-            boolean scrapped = officeEquipmentService.scrapEquipment(itemId);
+            boolean scrapped = officeEquipmentService.scrapEquipment(itemId, scrapOpreator);
             if (!scrapped) {
                 response.getWriter().write(gson.toJson(WebServerResponse.failure("报废设备失败")));
                 return;
