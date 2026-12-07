@@ -14,4 +14,10 @@ import java.io.Serializable;
 public class AddrInfo implements Serializable {
     private String addr_code;
     private String addr_name;
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 addr_code */
+    public void setAddrCode(String value) { this.addr_code = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 addr_name */
+    public void setAddrName(String value) { this.addr_name = value; }
 }

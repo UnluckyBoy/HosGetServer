@@ -33,4 +33,13 @@ public class MonthCountBean implements Serializable {
             default -> null;
         };
     }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 month_number */
+    public void setMonthNumber(String value) { this.month_number = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 order_count */
+    public void setOrderCount(String value) { this.order_count = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 valid_count */
+    public void setValidCount(String value) { this.valid_count = value; }
 }

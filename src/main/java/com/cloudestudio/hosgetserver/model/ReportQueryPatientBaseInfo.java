@@ -19,4 +19,25 @@ public class ReportQueryPatientBaseInfo {
     private String contract_tel;
     private String contracts;
     private String workunit;
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 serial_number */
+    public void setSerialNumber(String value) { this.serial_number = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 patient_name */
+    public void setPatientName(String value) { this.patient_name = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 patient_idcard */
+    public void setPatientIdcard(String value) { this.patient_idcard = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 gender_code */
+    public void setGenderCode(String value) { this.gender_code = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 gender_name */
+    public void setGenderName(String value) { this.gender_name = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 patient_age */
+    public void setPatientAge(String value) { this.patient_age = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 contract_tel */
+    public void setContractTel(String value) { this.contract_tel = value; }
 }

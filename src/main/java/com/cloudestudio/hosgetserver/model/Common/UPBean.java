@@ -20,4 +20,7 @@ public class UPBean implements Serializable {
     private String uName;
     private String department_name;
     private String permissions;
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 department_name */
+    public void setDepartmentName(String value) { this.department_name = value; }
 }

@@ -19,4 +19,13 @@ public class UserInfoBean implements Serializable {
     private String headerImageUrl;
     private String authority_key;
     private String department_name;
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 organization_name */
+    public void setOrganizationName(String value) { this.organization_name = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 authority_key */
+    public void setAuthorityKey(String value) { this.authority_key = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 department_name */
+    public void setDepartmentName(String value) { this.department_name = value; }
 }

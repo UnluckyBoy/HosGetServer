@@ -30,4 +30,55 @@ public class SettlementBean implements Serializable {
     private BigDecimal CIVIL_SERVANT_AMOUNT;
     private BigDecimal SERIOUS_ILLNESS_AMOUNT;
     private BigDecimal BALANCE_PERSONAL_ACCOUNT;
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 PATIENT_NAME */
+    public void setPATIENTNAME(String value) { this.PATIENT_NAME = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 IDCARD_NUMBER */
+    public void setIDCARDNUMBER(String value) { this.IDCARD_NUMBER = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 VISIT_NUMBER */
+    public void setVISITNUMBER(String value) { this.VISIT_NUMBER = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 SETTLEMENT_NUMBER */
+    public void setSETTLEMENTNUMBER(String value) { this.SETTLEMENT_NUMBER = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 SETTLEMENT_TYPE */
+    public void setSETTLEMENTTYPE(String value) { this.SETTLEMENT_TYPE = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 OPERATION_TIME */
+    public void setOPERATIONTIME(String value) { this.OPERATION_TIME = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 OPERATOR_NAME */
+    public void setOPERATORNAME(String value) { this.OPERATOR_NAME = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 TOTAL_EXPENSES */
+    public void setTOTALEXPENSES(BigDecimal value) { this.TOTAL_EXPENSES = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 CASH_PAYMENT */
+    public void setCASHPAYMENT(BigDecimal value) { this.CASH_PAYMENT = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 MEDICAL_TOTAL_AMOUNT */
+    public void setMEDICALTOTALAMOUNT(BigDecimal value) { this.MEDICAL_TOTAL_AMOUNT = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 BASIC_MEDICAL_AMOUNT */
+    public void setBASICMEDICALAMOUNT(BigDecimal value) { this.BASIC_MEDICAL_AMOUNT = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 PERSONAL_AMOUNT */
+    public void setPERSONALAMOUNT(BigDecimal value) { this.PERSONAL_AMOUNT = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 HOS_AMOUNT */
+    public void setHOSAMOUNT(BigDecimal value) { this.HOS_AMOUNT = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 ASSISTANCE_AMOUNT */
+    public void setASSISTANCEAMOUNT(BigDecimal value) { this.ASSISTANCE_AMOUNT = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 CIVIL_SERVANT_AMOUNT */
+    public void setCIVILSERVANTAMOUNT(BigDecimal value) { this.CIVIL_SERVANT_AMOUNT = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 SERIOUS_ILLNESS_AMOUNT */
+    public void setSERIOUSILLNESSAMOUNT(BigDecimal value) { this.SERIOUS_ILLNESS_AMOUNT = value; }
+
+    /** MyBatis-Plus 下划线转驼峰兼容：列名 -> 原字段 BALANCE_PERSONAL_ACCOUNT */
+    public void setBALANCEPERSONALACCOUNT(BigDecimal value) { this.BALANCE_PERSONAL_ACCOUNT = value; }
 }
